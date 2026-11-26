@@ -37,6 +37,7 @@ jobs:
           python3 -m venv --system-site-packages .venv
           .venv/bin/pip install -r requirements.txt
       - name: Run ROS bridge smoke test on virtual bus
+        shell: bash
         run: |
           source /opt/ros/jazzy/setup.bash
           export ROS_LOG_DIR=/tmp/imu_can/ros_log
