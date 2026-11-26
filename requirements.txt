@@ -1,0 +1,4 @@
+cantools>=39,<41
+python-can>=4.4,<5
+pytest>=8,<9
+PyYAML>=6,<7
